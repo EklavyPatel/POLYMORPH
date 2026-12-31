@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "id": "a7769135-f7aa-4f19-8d97-21e61028819a",
+      "type": "project",
+      "label": "a7769135-f7aa-4f19-8d97-21e61028819a",
+      "path": ""
+    },
+    {
+      "id": "d558a8a0-3bdc-5407-a8b5-99060ab82cb5",
+      "type": "file",
+      "label": "basic.c",
+      "path": "basic.c"
+    },
+    {
+      "id": "455940d0-a12c-56f0-bde4-c8290fa46a04",
+      "type": "file",
+      "label": "math_ops.h",
+      "path": "math_ops.h"
+    },
+    {
+      "id": "a0006d71-0446-5fcb-8391-007e254983ff",
+      "type": "file",
+      "label": "vector.c",
+      "path": "vector.c"
+    },
+    {
+      "id": "90f8550e-8b42-563b-a808-25579e570165",
+      "type": "module",
+      "label": "add",
+      "path": "basic.c"
+    },
+    {
+      "id": "cc812a24-815a-5e7d-bc03-92c830a72e29",
+      "type": "function",
+      "label": "add",
+      "path": "basic.c"
+    },
+    {
+      "id": "743a3ea6-f59e-5dde-ad24-88757b5e7959",
+      "type": "module",
+      "label": "square",
+      "path": "basic.c"
+    },
+    {
+      "id": "573b7514-7ca2-595f-9297-cda1b6376562",
+      "type": "function",
+      "label": "square",
+      "path": "basic.c"
+    },
+    {
+      "id": "60f12c6e-837e-5d76-b821-bf894d97d689",
+      "type": "module",
+      "label": "sum_of_squares",
+      "path": "vector.c"
+    },
+    {
+      "id": "cd59d681-0b43-596d-aecc-49bc2ca90dda",
+      "type": "function",
+      "label": "sum_of_squares",
+      "path": "vector.c"
+    },
+    {
+      "id": "26dd1abe-7a03-57d3-ad57-127c53799c4b",
+      "type": "macro",
+      "label": "MATH_OPS_H",
+      "path": "math_ops.h"
+    }
+  ],
+  "edges": [
+    {
+      "source": "455940d0-a12c-56f0-bde4-c8290fa46a04",
+      "type": "DEPENDS_ON",
+      "target": "26dd1abe-7a03-57d3-ad57-127c53799c4b"
+    },
+    {
+      "source": "60f12c6e-837e-5d76-b821-bf894d97d689",
+      "type": "DEPENDS_ON",
+      "target": "743a3ea6-f59e-5dde-ad24-88757b5e7959"
+    },
+    {
+      "source": "60f12c6e-837e-5d76-b821-bf894d97d689",
+      "type": "DEPENDS_ON",
+      "target": "90f8550e-8b42-563b-a808-25579e570165"
+    },
+    {
+      "source": "60f12c6e-837e-5d76-b821-bf894d97d689",
+      "type": "DEPENDS_ON",
+      "target": "cd59d681-0b43-596d-aecc-49bc2ca90dda"
+    },
+    {
+      "source": "743a3ea6-f59e-5dde-ad24-88757b5e7959",
+      "type": "DEPENDS_ON",
+      "target": "573b7514-7ca2-595f-9297-cda1b6376562"
+    },
+    {
+      "source": "90f8550e-8b42-563b-a808-25579e570165",
+      "type": "DEPENDS_ON",
+      "target": "cc812a24-815a-5e7d-bc03-92c830a72e29"
+    },
+    {
+      "source": "a0006d71-0446-5fcb-8391-007e254983ff",
+      "type": "DEPENDS_ON",
+      "target": "60f12c6e-837e-5d76-b821-bf894d97d689"
+    },
+    {
+      "source": "a0006d71-0446-5fcb-8391-007e254983ff",
+      "type": "INCLUDES",
+      "target": "455940d0-a12c-56f0-bde4-c8290fa46a04"
+    },
+    {
+      "source": "a7769135-f7aa-4f19-8d97-21e61028819a",
+      "type": "DEPENDS_ON",
+      "target": "455940d0-a12c-56f0-bde4-c8290fa46a04"
+    },
+    {
+      "source": "a7769135-f7aa-4f19-8d97-21e61028819a",
+      "type": "DEPENDS_ON",
+      "target": "a0006d71-0446-5fcb-8391-007e254983ff"
+    },
+    {
+      "source": "a7769135-f7aa-4f19-8d97-21e61028819a",
+      "type": "DEPENDS_ON",
+      "target": "d558a8a0-3bdc-5407-a8b5-99060ab82cb5"
+    },
+    {
+      "source": "cd59d681-0b43-596d-aecc-49bc2ca90dda",
+      "type": "CALLS",
+      "target": "573b7514-7ca2-595f-9297-cda1b6376562"
+    },
+    {
+      "source": "cd59d681-0b43-596d-aecc-49bc2ca90dda",
+      "type": "CALLS",
+      "target": "cc812a24-815a-5e7d-bc03-92c830a72e29"
+    },
+    {
+      "source": "d558a8a0-3bdc-5407-a8b5-99060ab82cb5",
+      "type": "DEPENDS_ON",
+      "target": "743a3ea6-f59e-5dde-ad24-88757b5e7959"
+    },
+    {
+      "source": "d558a8a0-3bdc-5407-a8b5-99060ab82cb5",
+      "type": "DEPENDS_ON",
+      "target": "90f8550e-8b42-563b-a808-25579e570165"
+    },
+    {
+      "source": "d558a8a0-3bdc-5407-a8b5-99060ab82cb5",
+      "type": "INCLUDES",
+      "target": "455940d0-a12c-56f0-bde4-c8290fa46a04"
+    }
+  ]
+}

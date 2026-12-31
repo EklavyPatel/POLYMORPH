@@ -1,0 +1,31 @@
+{
+  "id": "b6425361-4369-441d-936a-55461576700a",
+  "created": "2026-12-30T14:06:00.451364+00:00",
+  "version": 1,
+  "status": "PLANNED",
+  "tasks": [
+    {
+      "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+      "targets": [
+        "rust"
+      ],
+      "affected": [
+        "60f12c6e-837e-5d76-b821-bf894d97d689"
+      ],
+      "dependencies": []
+    }
+  ],
+  "mode": "manual",
+  "preferences": {
+    "policy": "BALANCED",
+    "weights": null,
+    "threshold": 0.05
+  },
+  "warnings": [],
+  "estimated_initial_calls": 1,
+  "max_calls": 12,
+  "increased_cost": false,
+  "digest": "fb06037afff25e20082b66003ca2109e4ac73742dd3b2291240fa0660348688a",
+  "analyses": "c9ed97ab-f200-4616-96ec-bc32de5675b7",
+  "projects": "a7769135-f7aa-4f19-8d97-21e61028819a"
+}

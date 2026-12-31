@@ -1,0 +1,102 @@
+[
+  {
+    "event_id": 4,
+    "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "type": "job.queued",
+    "stage": "QUEUED",
+    "message": "Queued",
+    "timestamp": "2026-12-30T14:06:00.461066+00:00",
+    "module_id": null,
+    "language": null
+  },
+  {
+    "event_id": 5,
+    "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "type": "job.generating",
+    "stage": "GENERATING",
+    "message": "GENERATING",
+    "timestamp": "2026-12-30T14:06:00.552070+00:00",
+    "module_id": null,
+    "language": null
+  },
+  {
+    "event_id": 6,
+    "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "type": "job.generating",
+    "stage": "GENERATING",
+    "message": "GENERATING",
+    "timestamp": "2026-12-30T14:06:00.565104+00:00",
+    "module_id": null,
+    "language": null
+  },
+  {
+    "event_id": 7,
+    "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "type": "candidate.generated",
+    "stage": "GENERATING",
+    "message": "Artifact prepared",
+    "timestamp": "2026-12-30T14:06:00.573570+00:00",
+    "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+    "language": "original"
+  },
+  {
+    "event_id": 8,
+    "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "type": "job.verifying",
+    "stage": "VERIFYING",
+    "message": "VERIFYING",
+    "timestamp": "2026-12-30T14:06:00.580966+00:00",
+    "module_id": null,
+    "language": null
+  },
+  {
+    "event_id": 9,
+    "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "type": "job.generating",
+    "stage": "GENERATING",
+    "message": "GENERATING",
+    "timestamp": "2026-12-30T14:06:00.602107+00:00",
+    "module_id": null,
+    "language": null
+  },
+  {
+    "event_id": 10,
+    "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "type": "candidate.generated",
+    "stage": "GENERATING",
+    "message": "Artifact prepared",
+    "timestamp": "2026-12-30T14:06:00.608526+00:00",
+    "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+    "language": "rust"
+  },
+  {
+    "event_id": 11,
+    "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "type": "job.verifying",
+    "stage": "VERIFYING",
+    "message": "VERIFYING",
+    "timestamp": "2026-12-30T14:06:00.610669+00:00",
+    "module_id": null,
+    "language": null
+  },
+  {
+    "event_id": 12,
+    "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "type": "job.scoring",
+    "stage": "SCORING",
+    "message": "SCORING",
+    "timestamp": "2026-12-30T14:06:00.613587+00:00",
+    "module_id": null,
+    "language": null
+  },
+  {
+    "event_id": 13,
+    "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "type": "job.completed",
+    "stage": "COMPLETED",
+    "message": "COMPLETED",
+    "timestamp": "2026-12-30T14:06:00.619784+00:00",
+    "module_id": null,
+    "language": null
+  }
+]

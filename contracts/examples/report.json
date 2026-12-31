@@ -1,0 +1,524 @@
+{
+  "notice": "SIMULATED EVIDENCE — NOT A VERIFIED MIGRATION",
+  "job": {
+    "id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+    "created": "2026-12-30T14:06:00.460615+00:00",
+    "status": "COMPLETED",
+    "version": 9,
+    "digest": "62080f96308c3555860e031ea4975a5d20ea178bc5a12f6f3161e9ec1e831d3c",
+    "plan_id": "b6425361-4369-441d-936a-55461576700a",
+    "retry": null,
+    "provider_hash": "273ead478a4eee6c4b421df6585258454697bae7ccf87f10e783dd6882bc532c",
+    "simulated": true,
+    "ai_calls": 1,
+    "resumes": 0,
+    "kind": "migration",
+    "projects": "a7769135-f7aa-4f19-8d97-21e61028819a",
+    "snapshots": "866c0c44-f1c4-40a9-a24f-466aa7a970fc"
+  },
+  "project": "Arithmetic",
+  "snapshot": {
+    "id": "866c0c44-f1c4-40a9-a24f-466aa7a970fc",
+    "created": "2026-12-30T14:06:00.251347+00:00",
+    "status": "CREATED",
+    "version": 1,
+    "tree": {
+      "basic.c": null,
+      "math_ops.h": null,
+      "vector.c": null
+    },
+    "unsupported": [],
+    "digest": "80d47d37facf3a278261b38e3c95cb3efe2c8e50f71dc789018c55003c2312f1",
+    "previous_analysis": null,
+    "duplicate": false,
+    "file_count": 3,
+    "lines": 21,
+    "projects": "a7769135-f7aa-4f19-8d97-21e61028819a"
+  },
+  "stats": {
+    "files": 3,
+    "lines": 21,
+    "function_count": 3,
+    "nodes": 11,
+    "edges": 16,
+    "semantic_files": 0,
+    "graph_engine": "networkx",
+    "cycles": 0
+  },
+  "modules": [
+    {
+      "id": "90f8550e-8b42-563b-a808-25579e570165",
+      "name": "add",
+      "category": "COMPUTATION",
+      "status": "ELIGIBLE",
+      "blockers": [],
+      "confidence": "MEDIUM"
+    },
+    {
+      "id": "743a3ea6-f59e-5dde-ad24-88757b5e7959",
+      "name": "square",
+      "category": "COMPUTATION",
+      "status": "ELIGIBLE",
+      "blockers": [],
+      "confidence": "MEDIUM"
+    },
+    {
+      "id": "60f12c6e-837e-5d76-b821-bf894d97d689",
+      "name": "sum_of_squares",
+      "category": "COMPUTATION",
+      "status": "ELIGIBLE",
+      "blockers": [],
+      "confidence": "MEDIUM"
+    }
+  ],
+  "plan": {
+    "id": "b6425361-4369-441d-936a-55461576700a",
+    "created": "2026-12-30T14:06:00.451364+00:00",
+    "status": "APPROVED",
+    "version": 2,
+    "mode": "manual",
+    "tasks": [
+      {
+        "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+        "targets": [
+          "rust"
+        ],
+        "affected": [
+          "60f12c6e-837e-5d76-b821-bf894d97d689"
+        ],
+        "dependencies": []
+      }
+    ],
+    "warnings": [],
+    "preferences": {
+      "policy": "BALANCED",
+      "weights": null,
+      "threshold": 0.05
+    },
+    "estimated_initial_calls": 1,
+    "max_calls": 12,
+    "increased_cost": false,
+    "digest": "fb06037afff25e20082b66003ca2109e4ac73742dd3b2291240fa0660348688a",
+    "analyses": "c9ed97ab-f200-4616-96ec-bc32de5675b7",
+    "projects": "a7769135-f7aa-4f19-8d97-21e61028819a",
+    "provider_hash": "273ead478a4eee6c4b421df6585258454697bae7ccf87f10e783dd6882bc532c"
+  },
+  "candidates": [
+    {
+      "id": "adbeb256-29a5-440c-a2e2-e8c149214c96",
+      "created": "2026-12-30T14:06:00.559059+00:00",
+      "status": "SIMULATED",
+      "version": 4,
+      "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+      "digest": "90f8550e-8b42-563b-a808-25579e570165",
+      "language": "original",
+      "simulated": true,
+      "experimental": false,
+      "jobs": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+      "artifact": "80d47d37facf3a278261b38e3c95cb3efe2c8e50f71dc789018c55003c2312f1",
+      "artifact_hash": "80d47d37facf3a278261b38e3c95cb3efe2c8e50f71dc789018c55003c2312f1",
+      "result_id": "02cf1e57-56ca-486c-b580-81c3d9c26d6b",
+      "finished": true,
+      "failure": null
+    },
+    {
+      "id": "48c18ee7-e77d-4eda-bb0b-ddef2571dd3c",
+      "created": "2026-12-30T14:06:00.600063+00:00",
+      "status": "SIMULATED",
+      "version": 4,
+      "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+      "digest": "90f8550e-8b42-563b-a808-25579e570165",
+      "language": "rust",
+      "simulated": true,
+      "experimental": false,
+      "jobs": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+      "artifact": "22cff9d4daa489040ba4c88f9c54613b285d79c8da5bdafc382b103930bd5d25",
+      "artifact_hash": "963d20a8525221bc5ab9f39b9638419dc0dff6b515afa4d86ffcb6857ade4196",
+      "result_id": "d4feddd5-1ee4-461c-9bcb-e09260addff6",
+      "finished": true,
+      "failure": null
+    }
+  ],
+  "attempts": [
+    {
+      "id": "63bc27aa-40b9-4813-b080-487d1807e144",
+      "created": "2026-12-30T14:06:00.567365+00:00",
+      "status": "ACCEPTED",
+      "version": 3,
+      "number": 1,
+      "digest": "586b5183d2b9eb51e9ab8fe9e61742bfac54aaa25995a428bb9cd70cfdb7bf6a",
+      "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+      "language": "original",
+      "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+      "cached": false,
+      "usage": {},
+      "candidates": "adbeb256-29a5-440c-a2e2-e8c149214c96",
+      "artifact": "80d47d37facf3a278261b38e3c95cb3efe2c8e50f71dc789018c55003c2312f1",
+      "artifact_hash": "80d47d37facf3a278261b38e3c95cb3efe2c8e50f71dc789018c55003c2312f1",
+      "failure": null,
+      "error_hash": "1f9b883a8fafa6ab884028fc9a81bbc3685c5fbd51bb08c161a346c16603a3ca",
+      "result_id": "02cf1e57-56ca-486c-b580-81c3d9c26d6b"
+    },
+    {
+      "id": "186ffdfd-bf1d-49d1-9276-615738dbf9b3",
+      "created": "2026-12-30T14:06:00.604974+00:00",
+      "status": "ACCEPTED",
+      "version": 3,
+      "number": 1,
+      "digest": "bb33ecc88427e53a266570458f89bb49eb008b14d6afe35e02c1a04af64f6e6e",
+      "job_id": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb",
+      "language": "rust",
+      "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+      "cached": false,
+      "usage": {},
+      "candidates": "48c18ee7-e77d-4eda-bb0b-ddef2571dd3c",
+      "artifact": "22cff9d4daa489040ba4c88f9c54613b285d79c8da5bdafc382b103930bd5d25",
+      "artifact_hash": "963d20a8525221bc5ab9f39b9638419dc0dff6b515afa4d86ffcb6857ade4196",
+      "failure": null,
+      "error_hash": "1f9b883a8fafa6ab884028fc9a81bbc3685c5fbd51bb08c161a346c16603a3ca",
+      "result_id": "d4feddd5-1ee4-461c-9bcb-e09260addff6"
+    }
+  ],
+  "evidence": [
+    {
+      "schema_version": "1.0",
+      "request_id": "7ed29337-8e3e-455c-9168-ac6af4d00f3b",
+      "project_id": "a7769135-f7aa-4f19-8d97-21e61028819a",
+      "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+      "candidate_id": "adbeb256-29a5-440c-a2e2-e8c149214c96",
+      "attempt": 1,
+      "original_source_hash": "80d47d37facf3a278261b38e3c95cb3efe2c8e50f71dc789018c55003c2312f1",
+      "artifact_hash": "80d47d37facf3a278261b38e3c95cb3efe2c8e50f71dc789018c55003c2312f1",
+      "target_language": "original",
+      "target_version": "source",
+      "verification_scope": "module",
+      "contract_hash": "8a573c1b0ba0d06f07a4d54fa732b0f3b9dca752b8648de1227999cd326382f4",
+      "status": "completed",
+      "evidence_source": "simulated",
+      "compilation": {
+        "status": "passed",
+        "duration_ms": 150.0,
+        "diagnostics": [],
+        "error_code": null
+      },
+      "behavior": {
+        "status": "passed",
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      },
+      "performance": {
+        "median_runtime_ms": 10.0,
+        "p95_runtime_ms": 11.0,
+        "peak_memory_bytes": 4096,
+        "sample_count": 30,
+        "uncertainty_fraction": 0.01,
+        "boundary_overhead_ms": 0.0
+      },
+      "formal_verification": {
+        "status": "not_requested",
+        "properties": [],
+        "assumptions": [],
+        "coverage": null
+      },
+      "safety": {
+        "status": "passed",
+        "findings": [],
+        "coverage": 1.0
+      },
+      "interface_status": "passed",
+      "integration_status": "passed",
+      "environment": {
+        "toolchain_version": "simulated",
+        "hardware_id": "simulated",
+        "configuration_hash": "f0a0647d000cf7d02e98a6f60287eb7dd249ddcceeae020f2915222099cb4aad",
+        "fixture_hash": "c115fa21a3d90493ad23a21b7bc0f86b15c73f0c2518cbd2a5d8e1e5ec207ead"
+      },
+      "maintenance": null
+    },
+    {
+      "schema_version": "1.0",
+      "request_id": "bd3dc0d9-6a9b-47b3-b5d6-b579177f9e93",
+      "project_id": "a7769135-f7aa-4f19-8d97-21e61028819a",
+      "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+      "candidate_id": "48c18ee7-e77d-4eda-bb0b-ddef2571dd3c",
+      "attempt": 1,
+      "original_source_hash": "80d47d37facf3a278261b38e3c95cb3efe2c8e50f71dc789018c55003c2312f1",
+      "artifact_hash": "963d20a8525221bc5ab9f39b9638419dc0dff6b515afa4d86ffcb6857ade4196",
+      "target_language": "rust",
+      "target_version": "2024",
+      "verification_scope": "module",
+      "contract_hash": "8a573c1b0ba0d06f07a4d54fa732b0f3b9dca752b8648de1227999cd326382f4",
+      "status": "completed",
+      "evidence_source": "simulated",
+      "compilation": {
+        "status": "passed",
+        "duration_ms": 150.0,
+        "diagnostics": [],
+        "error_code": null
+      },
+      "behavior": {
+        "status": "passed",
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      },
+      "performance": {
+        "median_runtime_ms": 7.0,
+        "p95_runtime_ms": 8.0,
+        "peak_memory_bytes": 4096,
+        "sample_count": 30,
+        "uncertainty_fraction": 0.01,
+        "boundary_overhead_ms": 0.0
+      },
+      "formal_verification": {
+        "status": "not_requested",
+        "properties": [],
+        "assumptions": [],
+        "coverage": null
+      },
+      "safety": {
+        "status": "passed",
+        "findings": [],
+        "coverage": 1.0
+      },
+      "interface_status": "passed",
+      "integration_status": "passed",
+      "environment": {
+        "toolchain_version": "simulated",
+        "hardware_id": "simulated",
+        "configuration_hash": "f0a0647d000cf7d02e98a6f60287eb7dd249ddcceeae020f2915222099cb4aad",
+        "fixture_hash": "c115fa21a3d90493ad23a21b7bc0f86b15c73f0c2518cbd2a5d8e1e5ec207ead"
+      },
+      "maintenance": null
+    }
+  ],
+  "decisions": [
+    {
+      "id": "5b194c91-ac21-40b3-af3f-9cc95653ddd5",
+      "created": "2026-12-30T14:06:00.618038+00:00",
+      "status": "SIMULATED",
+      "version": 1,
+      "selected": "original",
+      "baseline": "original",
+      "reason": "rust has the highest eligible weighted score after integration checks.",
+      "policy": "BALANCED",
+      "policy_version": "1.0",
+      "weights": {
+        "runtime": 30,
+        "safety": 25,
+        "memory": 15,
+        "formal": 15,
+        "maintainability": 10,
+        "compilation": 5
+      },
+      "threshold": 0.05,
+      "confidence": "LOW",
+      "human_approval_required": true,
+      "limitations": [
+        "SIMULATED EVIDENCE — NOT A VERIFIED MIGRATION",
+        "Module evidence cannot establish whole-project correctness.",
+        "Review toolchain, dependency and maintenance costs before approving a change.",
+        "Unavailable for common comparison: formal, maintainability"
+      ],
+      "rejected": {
+        "original": "lower rank after deterministic tie break"
+      },
+      "eligibility": {
+        "original": true,
+        "rust": true
+      },
+      "evidence": {
+        "original": {
+          "request_id": "7ed29337-8e3e-455c-9168-ac6af4d00f3b",
+          "candidate_id": "adbeb256-29a5-440c-a2e2-e8c149214c96",
+          "attempt": 1,
+          "artifact_hash": "80d47d37facf3a278261b38e3c95cb3efe2c8e50f71dc789018c55003c2312f1",
+          "evidence_source": "simulated"
+        },
+        "rust": {
+          "request_id": "bd3dc0d9-6a9b-47b3-b5d6-b579177f9e93",
+          "candidate_id": "48c18ee7-e77d-4eda-bb0b-ddef2571dd3c",
+          "attempt": 1,
+          "artifact_hash": "963d20a8525221bc5ab9f39b9638419dc0dff6b515afa4d86ffcb6857ade4196",
+          "evidence_source": "simulated"
+        }
+      },
+      "integration_overhead_ms": {
+        "original": 0.0,
+        "rust": 0.0
+      },
+      "simulated": true,
+      "comparisons": {
+        "original": {
+          "runtime": 10.0,
+          "memory": 4096,
+          "compilation": 150.0,
+          "safety": 1.0
+        },
+        "rust": {
+          "runtime": 7.0,
+          "memory": 4096,
+          "compilation": 150.0,
+          "safety": 1.0
+        }
+      },
+      "scores": {
+        "original": {
+          "contributions": {
+            "runtime": 0.27999999999999997,
+            "safety": 0.3333333333333333,
+            "memory": 0.2,
+            "compilation": 0.06666666666666667
+          },
+          "total": 0.88
+        },
+        "rust": {
+          "contributions": {
+            "runtime": 0.4,
+            "safety": 0.3333333333333333,
+            "memory": 0.2,
+            "compilation": 0.06666666666666667
+          },
+          "total": 1.0
+        }
+      },
+      "maintenance": {},
+      "effective_weights": {
+        "runtime": 0.4,
+        "safety": 0.3333333333333333,
+        "memory": 0.2,
+        "compilation": 0.06666666666666667
+      },
+      "runtime_gain_lower_bound": {
+        "rust": 0.2858585858585858
+      },
+      "simulated_selection": "rust",
+      "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+      "digest": "90f8550e-8b42-563b-a808-25579e570165",
+      "failures": {},
+      "preferences": {
+        "policy": "BALANCED",
+        "weights": null,
+        "threshold": 0.05
+      },
+      "jobs": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb"
+    }
+  ],
+  "integration_status": "ASSEMBLED_UNVERIFIED",
+  "limitations": [
+    "Static metrics are approximate",
+    "Module evidence cannot establish application correctness",
+    "Diagnostics omitted from export"
+  ],
+  "diagnostics": [
+    {
+      "path": "basic.c",
+      "message": "Syntax only. Semantic analysis unavailable or outside isolated C subset."
+    },
+    {
+      "path": "math_ops.h",
+      "message": "Syntax only. Semantic analysis unavailable or outside isolated C subset."
+    },
+    {
+      "path": "vector.c",
+      "message": "Syntax only. Semantic analysis unavailable or outside isolated C subset."
+    }
+  ],
+  "retained_original": [
+    "60f12c6e-837e-5d76-b821-bf894d97d689",
+    "743a3ea6-f59e-5dde-ad24-88757b5e7959",
+    "90f8550e-8b42-563b-a808-25579e570165"
+  ],
+  "assembly": {
+    "id": "1ba02a28-9913-49df-bfe7-a9710449cbde",
+    "created": "2026-12-30T14:06:00.627211+00:00",
+    "status": "ASSEMBLED_UNVERIFIED",
+    "version": 1,
+    "previous": null,
+    "snapshot_id": "866c0c44-f1c4-40a9-a24f-466aa7a970fc",
+    "entries": {
+      "48c18ee7-e77d-4eda-bb0b-ddef2571dd3c": {
+        "language": "rust",
+        "module_id": "90f8550e-8b42-563b-a808-25579e570165",
+        "interface": {
+          "signature": "int add(int left, int right)",
+          "inputs": [
+            "int left",
+            "int right"
+          ],
+          "outputs": [
+            "int"
+          ]
+        },
+        "boundary": {
+          "abi": "signed-i32-json",
+          "order": [
+            "left",
+            "right"
+          ],
+          "request": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "version": {
+                "const": "1.0"
+              },
+              "left": {
+                "type": "integer",
+                "minimum": -2147483648,
+                "maximum": 2147483647
+              },
+              "right": {
+                "type": "integer",
+                "minimum": -2147483648,
+                "maximum": 2147483647
+              }
+            },
+            "required": [
+              "version",
+              "left",
+              "right"
+            ]
+          },
+          "response": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "version": {
+                "const": "1.0"
+              },
+              "result": {
+                "type": "integer",
+                "minimum": -2147483648,
+                "maximum": 2147483647
+              }
+            },
+            "required": [
+              "version",
+              "result"
+            ]
+          },
+          "requires_review": [
+            "Confirm sizeof(int) == 4 and signed representation",
+            "Apply fixture-specific bounds before evaluation"
+          ]
+        },
+        "artifact": "22cff9d4daa489040ba4c88f9c54613b285d79c8da5bdafc382b103930bd5d25",
+        "artifact_hash": "963d20a8525221bc5ab9f39b9638419dc0dff6b515afa4d86ffcb6857ade4196"
+      }
+    },
+    "selected": {
+      "90f8550e-8b42-563b-a808-25579e570165": "original"
+    },
+    "simulated": true,
+    "requirements": [
+      "Review interface and numeric bounds",
+      "Supply isolated JSON adapter and build configuration",
+      "Verify complete application externally"
+    ],
+    "jobs": "873cde9e-ce08-49b9-a0c6-c2a669d8dbdb"
+  }
+}

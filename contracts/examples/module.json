@@ -1,0 +1,90 @@
+{
+  "name": "add",
+  "path": "basic.c",
+  "source": "int add(int left, int right) {\n    return left + right;\n}",
+  "source_hash": "dfb786e985eba059e7c6d9f55333c94c83ae450c6fa3caa030b9da4a577040d7",
+  "range": [
+    3,
+    5
+  ],
+  "byte_range": [
+    23,
+    80
+  ],
+  "lines": 3,
+  "complexity": 1,
+  "interface": {
+    "signature": "int add(int left, int right)",
+    "inputs": [
+      "int left",
+      "int right"
+    ],
+    "outputs": [
+      "int"
+    ]
+  },
+  "calls": [],
+  "references": [],
+  "writes": [],
+  "reads": [],
+  "types": [],
+  "blockers": [],
+  "internal": false,
+  "id": "90f8550e-8b42-563b-a808-25579e570165",
+  "function_id": "cc812a24-815a-5e7d-bc03-92c830a72e29",
+  "context_hash": "a66431eca1751f3341a9c7376f017154bedf4de3c05c02f14a8581ac1ed90cfc",
+  "shared_state": [],
+  "external": [],
+  "macro_usage": [],
+  "required_declarations": [
+    "int add(int left, int right);"
+  ],
+  "category": "COMPUTATION",
+  "status": "ELIGIBLE",
+  "confidence": "MEDIUM",
+  "dependencies": [],
+  "fan_in": 1,
+  "fan_out": 0,
+  "dependency_depth": 0,
+  "coupling": 1,
+  "difficulty": "LOW",
+  "supported_targets": [
+    "rust",
+    "blood",
+    "rattle"
+  ],
+  "impact": {
+    "required_declarations": [
+      "int add(int left, int right);"
+    ],
+    "direct_callers": [
+      "60f12c6e-837e-5d76-b821-bf894d97d689"
+    ],
+    "downstream_dependencies": [],
+    "affected_modules": [
+      "60f12c6e-837e-5d76-b821-bf894d97d689"
+    ],
+    "shared_state": [],
+    "interface": {
+      "signature": "int add(int left, int right)",
+      "inputs": [
+        "int left",
+        "int right"
+      ],
+      "outputs": [
+        "int"
+      ]
+    },
+    "blockers": [],
+    "suggested_order": [
+      "90f8550e-8b42-563b-a808-25579e570165"
+    ],
+    "confidence": "MEDIUM",
+    "group": [
+      "90f8550e-8b42-563b-a808-25579e570165"
+    ]
+  },
+  "revision": "99a3fff77c47a0a1688da9d1d7e9adbd2d579ad1497da499b7c55a1bcee7e26c",
+  "fingerprint": "e3535efcf5b04cdfa30c1e1e785aae49a190dc9c2da61a3e7b1be753d0af4e92",
+  "invalidated": true
+}
