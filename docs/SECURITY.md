@@ -1,0 +1,11 @@
+# Private development threat model
+
+One trusted operator owns the local workspace. There is no account system. IDs are references, never authorization tokens. Keep the service on loopback with one worker. Do not publish, proxy, tunnel or enable forwarded headers. CORS, origin validation and peer restrictions are supplementary defenses. A local process can access project data. Never share Codex authentication.
+
+Only ingest trusted projects after removing secrets. Archives are read into source maps with path, symlink, size, ratio and content checks. Only UTF-8 C family files enter the snapshot. Unsupported names may be reported. Secret filtering is heuristic. Local registration requires a trusted, static WORKSPACE_ROOT with no concurrent writers or untrusted hard links. Leave it unset otherwise. Never point it at your home or a drive root. No uploaded instructions, build tools, includes, programs or generated commands are run.
+
+A project with ai_consent true permits provider processing for all its snapshots. Create separate projects for different permissions. Codex gets excerpts and bounded diagnostics. The configured verifier receives the entire filtered snapshot and artifacts. Confirm both data transfers are allowed. Treat all generated and returned data as hostile. Compilation and execution require independent isolation on the testing machine. Restrict verifier access, enforce TLS outside loopback and rotate its separate token privately.
+
+Persistent mode keeps project metadata, source, reports, attempts and evidence indefinitely under backend/data unless DATA or DATABASE_URL is overridden. Protect the directory and backups with OS permissions and disk encryption. RETENTION=session uses a fresh temporary directory and database for this server session, ignores persistent paths and removes only that temporary directory on normal shutdown. Crashes can leave temporary data. This is not secure erasure. ZIPs contain source and must be protected separately.
+
+Before any shared deployment disable the subscription provider. Require authenticated identities, project-level authorization, per-tenant isolation, quotas, CSRF defenses, sandboxed parsing and generation, audit logging, encrypted storage, deletion policies, TLS and independent security review. Production security has not been established.
