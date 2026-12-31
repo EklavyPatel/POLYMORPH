@@ -1,0 +1,15 @@
+[project]
+name = "polymorph"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["fastapi","uvicorn","pydantic>=2","python-dotenv","sqlalchemy>=2","alembic","httpx","python-multipart","tree-sitter>=0.25","tree-sitter-cpp"]
+[project.optional-dependencies]
+dev = ["pytest","pytest-asyncio","ruff","mypy","pytest-cov"]
+analysis = ["networkx","tree-sitter-c","libclang"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+[tool.mypy]
+ignore_missing_imports = true
+check_untyped_defs = true
