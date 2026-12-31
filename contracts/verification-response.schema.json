@@ -1,0 +1,548 @@
+{
+  "$defs": {
+    "Behavior": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "passed",
+            "failed",
+            "partial",
+            "not_requested",
+            "not_evaluated",
+            "unsupported",
+            "unavailable",
+            "timeout",
+            "error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "total": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Total",
+          "type": "integer"
+        },
+        "passed": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Passed",
+          "type": "integer"
+        },
+        "failed": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Failed",
+          "type": "integer"
+        },
+        "skipped": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Skipped",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "status",
+        "total",
+        "passed",
+        "failed",
+        "skipped"
+      ],
+      "title": "Behavior",
+      "type": "object"
+    },
+    "Compilation": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "passed",
+            "failed",
+            "partial",
+            "not_requested",
+            "not_evaluated",
+            "unsupported",
+            "unavailable",
+            "timeout",
+            "error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "duration_ms": {
+          "anyOf": [
+            {
+              "maximum": 86400000,
+              "minimum": 1e-09,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Duration Ms"
+        },
+        "diagnostics": {
+          "items": {
+            "maxLength": 2048,
+            "type": "string"
+          },
+          "maxItems": 50,
+          "title": "Diagnostics",
+          "type": "array"
+        },
+        "error_code": {
+          "anyOf": [
+            {
+              "enum": [
+                "SYNTAX_ERROR",
+                "TYPE_ERROR",
+                "UNSUPPORTED_FEATURE",
+                "INTERFACE_MISMATCH",
+                "COMPILATION_FAILED"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error Code"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "title": "Compilation",
+      "type": "object"
+    },
+    "Environment": {
+      "additionalProperties": false,
+      "properties": {
+        "toolchain_version": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Toolchain Version",
+          "type": "string"
+        },
+        "hardware_id": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Hardware Id",
+          "type": "string"
+        },
+        "configuration_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Configuration Hash",
+          "type": "string"
+        },
+        "fixture_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Fixture Hash",
+          "type": "string"
+        }
+      },
+      "required": [
+        "toolchain_version",
+        "hardware_id",
+        "configuration_hash",
+        "fixture_hash"
+      ],
+      "title": "Environment",
+      "type": "object"
+    },
+    "Formal": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "passed",
+            "failed",
+            "partial",
+            "not_requested",
+            "not_evaluated",
+            "unsupported",
+            "unavailable",
+            "timeout",
+            "error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "properties": {
+          "type": "array",
+          "items": {
+            "maxLength": 2048,
+            "type": "string"
+          },
+          "maxItems": 50,
+          "title": "Properties"
+        },
+        "assumptions": {
+          "items": {
+            "maxLength": 2048,
+            "type": "string"
+          },
+          "maxItems": 50,
+          "title": "Assumptions",
+          "type": "array"
+        },
+        "coverage": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Coverage"
+        }
+      },
+      "required": [
+        "status",
+        "properties",
+        "assumptions"
+      ],
+      "title": "Formal",
+      "type": "object"
+    },
+    "Maintenance": {
+      "additionalProperties": false,
+      "description": "Counts for the integrated build under the configured review rubric.",
+      "properties": {
+        "extra_toolchains": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Extra Toolchains",
+          "type": "integer"
+        },
+        "extra_dependencies": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Extra Dependencies",
+          "type": "integer"
+        },
+        "extra_build_steps": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Extra Build Steps",
+          "type": "integer"
+        },
+        "reviewed_pass_fraction": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Reviewed Pass Fraction",
+          "type": "number"
+        }
+      },
+      "required": [
+        "extra_toolchains",
+        "extra_dependencies",
+        "extra_build_steps",
+        "reviewed_pass_fraction"
+      ],
+      "title": "Maintenance",
+      "type": "object"
+    },
+    "Performance": {
+      "additionalProperties": false,
+      "properties": {
+        "median_runtime_ms": {
+          "maximum": 86400000,
+          "minimum": 1e-09,
+          "title": "Median Runtime Ms",
+          "type": "number"
+        },
+        "p95_runtime_ms": {
+          "maximum": 86400000,
+          "minimum": 1e-09,
+          "title": "P95 Runtime Ms",
+          "type": "number"
+        },
+        "peak_memory_bytes": {
+          "exclusiveMinimum": 0,
+          "maximum": 1125899906842624,
+          "title": "Peak Memory Bytes",
+          "type": "integer"
+        },
+        "sample_count": {
+          "exclusiveMinimum": 0,
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Sample Count",
+          "type": "integer"
+        },
+        "uncertainty_fraction": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Uncertainty Fraction",
+          "type": "number"
+        },
+        "boundary_overhead_ms": {
+          "minimum": 0,
+          "title": "Boundary Overhead Ms",
+          "type": "number"
+        }
+      },
+      "required": [
+        "median_runtime_ms",
+        "p95_runtime_ms",
+        "peak_memory_bytes",
+        "sample_count",
+        "uncertainty_fraction",
+        "boundary_overhead_ms"
+      ],
+      "title": "Performance",
+      "type": "object"
+    },
+    "Safety": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "passed",
+            "failed",
+            "partial",
+            "not_requested",
+            "not_evaluated",
+            "unsupported",
+            "unavailable",
+            "timeout",
+            "error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "findings": {
+          "items": {
+            "maxLength": 2048,
+            "type": "string"
+          },
+          "maxItems": 50,
+          "title": "Findings",
+          "type": "array"
+        },
+        "coverage": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Coverage"
+        }
+      },
+      "required": [
+        "status",
+        "findings"
+      ],
+      "title": "Safety",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "request_id": {
+      "pattern": "^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$",
+      "title": "Request Id",
+      "type": "string"
+    },
+    "project_id": {
+      "pattern": "^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$",
+      "title": "Project Id",
+      "type": "string"
+    },
+    "module_id": {
+      "pattern": "^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$",
+      "title": "Module Id",
+      "type": "string"
+    },
+    "candidate_id": {
+      "pattern": "^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$",
+      "title": "Candidate Id",
+      "type": "string"
+    },
+    "attempt": {
+      "exclusiveMaximum": 1000000,
+      "minimum": 0,
+      "title": "Attempt",
+      "type": "integer"
+    },
+    "original_source_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Original Source Hash",
+      "type": "string"
+    },
+    "artifact_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Artifact Hash",
+      "type": "string"
+    },
+    "target_language": {
+      "enum": [
+        "original",
+        "rust",
+        "blood",
+        "rattle"
+      ],
+      "title": "Target Language",
+      "type": "string"
+    },
+    "target_version": {
+      "maxLength": 200,
+      "minLength": 1,
+      "title": "Target Version",
+      "type": "string"
+    },
+    "verification_scope": {
+      "enum": [
+        "module",
+        "whole_project"
+      ],
+      "title": "Verification Scope",
+      "type": "string"
+    },
+    "contract_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Contract Hash",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "completed",
+        "unavailable",
+        "timeout",
+        "unsupported",
+        "error"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "evidence_source": {
+      "enum": [
+        "real",
+        "simulated",
+        "client"
+      ],
+      "title": "Evidence Source",
+      "type": "string"
+    },
+    "compilation": {
+      "$ref": "#/$defs/Compilation"
+    },
+    "behavior": {
+      "$ref": "#/$defs/Behavior"
+    },
+    "performance": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Performance"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "formal_verification": {
+      "$ref": "#/$defs/Formal"
+    },
+    "safety": {
+      "$ref": "#/$defs/Safety"
+    },
+    "interface_status": {
+      "enum": [
+        "passed",
+        "failed",
+        "partial",
+        "not_requested",
+        "not_evaluated",
+        "unsupported",
+        "unavailable",
+        "timeout",
+        "error"
+      ],
+      "title": "Interface Status",
+      "type": "string"
+    },
+    "integration_status": {
+      "enum": [
+        "passed",
+        "failed",
+        "partial",
+        "not_requested",
+        "not_evaluated",
+        "unsupported",
+        "unavailable",
+        "timeout",
+        "error"
+      ],
+      "title": "Integration Status",
+      "type": "string"
+    },
+    "environment": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Environment"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "maintenance": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Maintenance"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "schema_version",
+    "request_id",
+    "project_id",
+    "module_id",
+    "candidate_id",
+    "attempt",
+    "original_source_hash",
+    "artifact_hash",
+    "target_language",
+    "target_version",
+    "verification_scope",
+    "contract_hash",
+    "status",
+    "evidence_source",
+    "compilation",
+    "behavior",
+    "formal_verification",
+    "safety",
+    "interface_status",
+    "integration_status"
+  ],
+  "title": "Result",
+  "type": "object"
+}

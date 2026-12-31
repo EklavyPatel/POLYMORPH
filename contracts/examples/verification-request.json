@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "request_id": "00000000-0000-4000-8000-000000000004",
+  "project_id": "00000000-0000-4000-8000-000000000001",
+  "module_id": "00000000-0000-4000-8000-000000000002",
+  "candidate_id": "00000000-0000-4000-8000-000000000003",
+  "attempt": 1,
+  "original_source_hash": "0eb75a725429ce22081e628eb6d7f0c3368ead26ad6a0f2d9dbbcd4d87f47fe3",
+  "artifact_hash": "802dc4003bda228c84411d26676ec87c0d06d5c9814b3b50756d95a2cdb6957d",
+  "target_language": "rust",
+  "target_version": "2024",
+  "verification_scope": "module",
+  "contract_hash": "c0ea97f660f55c5d6278ef23c01e8b18ec0ded4c8f361acf66dbd6cfa641a9a7",
+  "interface": {
+    "name": "add"
+  },
+  "test_fixtures": [
+    "module:00000000-0000-4000-8000-000000000002"
+  ],
+  "requested_checks": [
+    "compilation",
+    "behavior",
+    "performance",
+    "safety",
+    "interface",
+    "integration"
+  ],
+  "resource_limits": {
+    "timeout_seconds": 120,
+    "memory_mb": 512,
+    "cpus": 1
+  },
+  "benchmark": {
+    "samples": 30,
+    "warmup": 3,
+    "include_boundary": true
+  }
+}

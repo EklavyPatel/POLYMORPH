@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "request_id": "00000000-0000-4000-8000-000000000004",
+  "project_id": "00000000-0000-4000-8000-000000000001",
+  "module_id": "00000000-0000-4000-8000-000000000002",
+  "candidate_id": "00000000-0000-4000-8000-000000000003",
+  "attempt": 1,
+  "original_source_hash": "0eb75a725429ce22081e628eb6d7f0c3368ead26ad6a0f2d9dbbcd4d87f47fe3",
+  "artifact_hash": "802dc4003bda228c84411d26676ec87c0d06d5c9814b3b50756d95a2cdb6957d",
+  "target_language": "rust",
+  "target_version": "2024",
+  "verification_scope": "module",
+  "contract_hash": "c0ea97f660f55c5d6278ef23c01e8b18ec0ded4c8f361acf66dbd6cfa641a9a7",
+  "status": "completed",
+  "evidence_source": "simulated",
+  "compilation": {
+    "status": "passed",
+    "duration_ms": 150.0,
+    "diagnostics": [],
+    "error_code": null
+  },
+  "behavior": {
+    "status": "passed",
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0
+  },
+  "performance": {
+    "median_runtime_ms": 10.0,
+    "p95_runtime_ms": 11.0,
+    "peak_memory_bytes": 4096,
+    "sample_count": 30,
+    "uncertainty_fraction": 0.01,
+    "boundary_overhead_ms": 0.0
+  },
+  "formal_verification": {
+    "status": "not_requested",
+    "properties": [],
+    "assumptions": [],
+    "coverage": null
+  },
+  "safety": {
+    "status": "passed",
+    "findings": [],
+    "coverage": 1.0
+  },
+  "interface_status": "passed",
+  "integration_status": "passed",
+  "environment": {
+    "toolchain_version": "simulated",
+    "hardware_id": "simulated",
+    "configuration_hash": "f0a0647d000cf7d02e98a6f60287eb7dd249ddcceeae020f2915222099cb4aad",
+    "fixture_hash": "4fa52e011390e35f7430734b3083b1e2fa149f8f1c05a22fe63707de01eda251"
+  },
+  "maintenance": null
+}
