@@ -1,0 +1,164 @@
+{
+  "$defs": {
+    "Artifact": {
+      "additionalProperties": false,
+      "properties": {
+        "relative_path": {
+          "title": "Relative Path",
+          "type": "string"
+        },
+        "content": {
+          "maxLength": 65536,
+          "minLength": 1,
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "relative_path",
+        "content"
+      ],
+      "title": "Artifact",
+      "type": "object"
+    },
+    "Interface": {
+      "additionalProperties": false,
+      "properties": {
+        "inputs": {
+          "items": {
+            "maxLength": 1024,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 24,
+          "title": "Inputs",
+          "type": "array"
+        },
+        "outputs": {
+          "items": {
+            "maxLength": 1024,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 24,
+          "title": "Outputs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "inputs",
+        "outputs"
+      ],
+      "title": "Interface",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "module_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Module Id",
+      "type": "string"
+    },
+    "target_language": {
+      "enum": [
+        "rust",
+        "blood",
+        "rattle"
+      ],
+      "title": "Target Language",
+      "type": "string"
+    },
+    "files": {
+      "items": {
+        "$ref": "#/$defs/Artifact"
+      },
+      "maxItems": 5,
+      "minItems": 1,
+      "title": "Files",
+      "type": "array"
+    },
+    "interface": {
+      "$ref": "#/$defs/Interface"
+    },
+    "dependencies": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 0,
+      "title": "Dependencies",
+      "type": "array"
+    },
+    "assumptions": {
+      "items": {
+        "maxLength": 1024,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 24,
+      "title": "Assumptions",
+      "type": "array"
+    },
+    "known_limitations": {
+      "items": {
+        "maxLength": 1024,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 24,
+      "title": "Known Limitations",
+      "type": "array"
+    },
+    "unsupported_features": {
+      "items": {
+        "maxLength": 1024,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 24,
+      "title": "Unsupported Features",
+      "type": "array"
+    },
+    "verification_requirements": {
+      "items": {
+        "maxLength": 1024,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 24,
+      "title": "Verification Requirements",
+      "type": "array"
+    },
+    "migration_notes": {
+      "items": {
+        "maxLength": 1024,
+        "minLength": 1,
+        "type": "string"
+      },
+      "maxItems": 24,
+      "title": "Migration Notes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "module_id",
+    "target_language",
+    "files",
+    "interface",
+    "dependencies",
+    "assumptions",
+    "known_limitations",
+    "unsupported_features",
+    "verification_requirements",
+    "migration_notes"
+  ],
+  "title": "Candidate",
+  "type": "object"
+}
